@@ -1,9 +1,19 @@
 ---
 author: Nicola F. Müller
-level: Intermediate
 title: Estimating Reassortment Networks with CoalRe
 subtitle: Estimating Reassortment Networks with CoalRe
-beastversion: 2.6.0
+beastversion_tutorial: 2.6.0
+workflow: Advanced analysis
+status: current
+keywords:
+- coalescent
+- reassortment
+- recombination
+- tip dating
+packages:
+- CoalRe
+domains:
+- epidemiology
 ---
 
 
